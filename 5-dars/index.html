@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            border: 2px solid #333;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            min-width: 150px;
+        }
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .sotilgan {
+            background-color: #ddd;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <h1>Massivdan kitob kartalari</h1>
+    <div id="natija"></div>
+    <script>
+        let natija = document.getElementById("natija");
+        let royxat = [
+            { nomi: "O'tkan kunlar", muallif: "Abdulla Qodiriy", narx: 45000, mavjud: true },
+            { nomi: "Mehrobdan chayon", muallif: "Abdulla Qodiriy", narx: 38000, mavjud: false },
+            { nomi: "Shum bola", muallif: "G'afur G'ulom", narx: 30000, mavjud: true },
+            { nomi: "Sariq devni minib", muallif: "Xudoyberdi To'xtaboyev", narx: 52000, mavjud: true },
+            { nomi: "Ikki eshik orasi", muallif: "O'tkir Hoshimov", narx: 60000, mavjud: false }
+        ];
+
+        natija.innerHTML += `<h2>1. Ro'yxat</h2>`;
+
+        for (let i = 0; i < royxat.length; i++) {
+            natija.innerHTML += `<p>${royxat[i].nomi}</p>`;
+        }
+
+        natija.innerHTML += `<h2>2. Kartalar</h2>`;
+
+        let HTMLkartalar = `<div class="card-container">`;
+
+        for (let i = 0; i < royxat.length; i++) {
+            HTMLkartalar += `
+                <div class="card">
+                    <h3>${royxat[i].nomi}</h3>
+                    <p>${royxat[i].muallif}</p>
+                    <small>${royxat[i].narx} so'm</small>
+                </div>
+            `;
+        }
+
+        HTMLkartalar += `</div>`;
+        natija.innerHTML += HTMLkartalar;
+
+        natija.innerHTML += `<h2>3. Shartli klass</h2>`;
+
+        let HammaKartlar = `<div class="card-container">`;
+
+        for (let i = 0; i < royxat.length; i++) {
+            let QoshimchaKlass = "";
+            if (royxat[i].mavjud === false) {
+                QoshimchaKlass = "sotilgan";
+            }
+            HammaKartlar += `
+                <div class="card ${QoshimchaKlass}">
+                    <h3>${royxat[i].nomi}</h3>
+                    <p>${royxat[i].muallif}</p>
+                    <small>${royxat[i].narx} so'm</small>
+                </div>
+            `;
+        }
+
+        HammaKartlar += `</div>`;
+        natija.innerHTML += HammaKartlar;
+    </script>
+</body>
+</html>
