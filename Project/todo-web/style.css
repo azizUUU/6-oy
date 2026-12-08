@@ -1,0 +1,207 @@
+.Night-btn {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.body--bg {
+    background-color: black;
+    color: white; 
+}
+
+.body--bg #inputB {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.main-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#inputB {
+    border: 1.5px solid #6C63FF;
+    border-radius: 5px;
+    height: 35px;
+    width: 450px;
+}
+
+#selected {
+    background-color: #6C63FF;
+    color: white;
+    padding: 11px 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+#selected option {
+    color: #6C63FF;
+    background-color: white;
+}
+#note1 input[type="checkbox"] {
+    accent-color: #6C63FF;
+    cursor: pointer;
+}
+
+.add-note{
+    display: none;
+    position: fixed;
+    top: 22%;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 400px;
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;   
+    border-radius: 10px;
+    border: 1px solid #111111;
+    margin-top: 50px;
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.add-note.is-open {
+    display: flex;
+}
+
+ #add-input1 {
+    border: 1px solid #6C63FF;
+    padding: 10px;
+    width: 300px;
+    border-radius: 4px;
+}
+
+ #add-input2 {
+    border: 1px solid #6C63FF;
+    padding: 10px;
+    width: 300px;
+    border-radius: 4px;
+}
+
+.add-note-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-note-input1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-note-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 310px;
+}
+
+.cancel-btn {
+    border: 1px solid #6C63FF;
+    border-radius: 4px;
+    color: #6C63FF;
+    background-color: white;
+    font-size: 13px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.apply-btn {
+    border: none;
+    color: white;
+    background-color: #6C63FF;
+    border-radius: 4px;
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.add-note-btn{
+    background-color: transparent;
+    border: transparent;
+    cursor: pointer;
+    position: fixed;
+    bottom: 40px;
+    right: 80px;
+}
+
+body.body--bg .add-note {
+  background-color: #1e1e1e;
+  border: 1px solid white;
+}
+
+body.body--bg .add-note h3 {
+  color: #ffffff;
+}
+body.body--bg .add-note input {
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #6C63FF;
+}
+
+body.body--bg .add-note .cancel-btn {
+  color: #6C63FF;
+  border: 1px solid #6C63FF;
+  background-color: transparent;
+}
+
+.yoqNatija {
+    background-image: url("./icons/empty.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    width: 300px;
+    min-height: 200px;
+    margin: 40px auto 0;
+}
+
+.note-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
+.note-content h4{
+    font-weight: 700;
+    font-size: 25px;
+}
+.note-content p{
+    font-weight: 700;
+    font-size: 25px;
+}
+hr{
+    width: 150px;
+}
+input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: transparent;
+    border: 1px solid #6C63FF;
+    color: white;
+    width: 20px;
+    height: 20px;
+    color: white;
+}
+input[type="checkbox"]:checked{
+    background-color: #6C63FF;
+}
+input[type="checkbox"]:checked::after {
+    content: "✓";
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
